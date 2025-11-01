@@ -1,0 +1,48 @@
+{
+    "acoes": [
+            {
+                "nome": "ligar",
+                "dispositivos": [
+                    "compressor"
+                ]
+            },
+            {
+                "nome": "desligar",
+                "dispositivos": [
+                    "compressor"
+                ]
+            },
+            {
+                "nome": "elevar",
+                "dispositivos": [
+                    "carro"
+                ]
+            },
+            {
+                "nome": "abaixar",
+                "dispositivos": [
+                    "carro"
+                ]
+            },
+            {
+                "nome": "gerar",
+                "dispositivos": [
+                    "relatorio",
+                    "relatório"
+                ]
+            },
+            {
+                "nome": "listar",
+                "dispositivos": [
+                    "mecanicos",
+                    "mecânicos"
+                ]
+            },
+            {
+                "nome": "consultar",
+                "dispositivos": [
+                    "agenda"
+                ]
+            }
+    ]
+}
